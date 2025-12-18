@@ -1,0 +1,31 @@
+IUXL - MOOC自动刷课工具 (支持批量账号 + UA轮换)
+
+现代化的MOOC自动刷课工具，专为批量学习场景设计。
+
+🌟 核心特性：
+- ✅ 批量账号管理 - 同时处理多个MOOC账号
+- ✅ User-Agent轮换 - 16种真实浏览器UA，避免检测
+- ✅ 实时状态监控 - 可视化进度条与详细状态
+- ✅ 分离式日志 - 每个账号独立日志标签
+- ✅ 现代化GUI - PyQt5精美界面
+
+🔒 反检测机制：
+- 随机User-Agent分配（Chrome/Firefox/Edge/Safari）
+- 无头模式支持
+- 静音播放
+- 智能延时
+
+📊 适用平台：
+- 中国高校外语慕课平台 (UMOOCs)
+
+🛠️ 技术栈：
+- Python 3.9+
+- PyQt5 (GUI)
+- DrissionPage (浏览器自动化)
+
+快速开始：
+1. pip install -r requirements.txt
+2. python iuxl.py
+3. 添加账号 → 开始刷课
+
+MIT License | 仅供学习研究使用

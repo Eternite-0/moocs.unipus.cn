@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# 配置文件（包含敏感信息）
+mooc_config.json
+mooc_accounts.json
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+temp/
+tmp/
+*.log
+
+# 浏览器数据（如有）
+*.exe
+*.db
+*.session
+
+# 测试文件
+test*.py
+test_*
